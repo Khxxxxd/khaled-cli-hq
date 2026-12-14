@@ -79,7 +79,7 @@ main() {
   (( swift_ver >= 6 )) || fail "أدوات أبل للمطورين عندك قديمة (Swift $swift_ver). حدّثها من «تحديث البرامج» في الإعدادات، وأعد الأمر."
   /usr/bin/python3 -c 'import sys; assert sys.version_info >= (3, 9)' 2>/dev/null \
     || fail "Python حق النظام ما يشتغل. أعد تركيب أدوات أبل للمطورين: xcode-select --install"
-  ok "أدوات أبل للمطورين (Swift $swift_ver، $(/usr/bin/python3 --version))"
+  ok "أدوات أبل للمطورين (Swift ${swift_ver}، $(/usr/bin/python3 --version))"
 
   # --- 2) الأداة ---------------------------------------------------------------
   say "تنزيل الأداة"
@@ -157,7 +157,7 @@ PY
 
   say "تم ✓"
   cat <<EOF
-   • افتح التطبيق «$NAME» من مجلد التطبيقات واسحب عليه المقطع،
+   • افتح التطبيق «${NAME}» من مجلد التطبيقات واسحب عليه المقطع،
      أو كلك يمين على المقطع في Finder › Quick Actions › $NAME · 4K
    • الناتج ينحفظ جنب المقطع باسم ..._4K_khaled_cli.mp4
    • ارفعه من متصفح الكمبيوتر: tiktok.com/tiktokstudio/upload
